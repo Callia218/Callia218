@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="188" viewBox="0 0 880 188" role="img" aria-labelledby="title desc">
-  <title id="title">Callia's GitHub snapshot</title><desc id="desc">1 stars, 1 followers, 18 public repositories. Python: 31%, TypeScript: 23%, Go: 15%, Other: 31%</desc>
+  <title id="title">Callia's GitHub snapshot</title><desc id="desc">1 stars, 1 followers, 19 public repositories. Python: 31%, TypeScript: 23%, Go: 15%, Other: 31%</desc>
   <defs>
     <style>
       svg { --paper:#faf7e9; --ink:#514a3c; --muted:#6e6a57; --edge:#cac9ae; --rule:#aaa98b; --green:#a0b77e; --blue:#8ebdb8; --gold:#dfc17e; --lilac:#b5a6b5; }
@@ -18,7 +18,7 @@
     <text x="0" y="47" class="caption">Public GitHub activity</text>
     <text x="0" y="101" class="value">1</text><text x="0" y="127" class="label">Stars received</text>
     <text x="151" y="101" class="value">1</text><text x="151" y="127" class="label">Followers</text>
-    <text x="280" y="101" class="value">18</text><text x="280" y="127" class="label">Public repos</text>
+    <text x="280" y="101" class="value">19</text><text x="280" y="127" class="label">Public repos</text>
   </g>
   <g transform="translate(468 25)">
     <text x="0" y="21" class="heading">Primary languages</text><path d="M0 29 Q115 33 244 28" fill="none" stroke="var(--blue)" stroke-width="2.4"/>
