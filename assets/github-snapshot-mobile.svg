@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="428" height="340" viewBox="0 0 428 340" role="img" aria-labelledby="title desc">
-  <title id="title">Callia's GitHub snapshot</title><desc id="desc">2 stars, 2 followers, 19 public repositories. Python: 31%, TypeScript: 23%, Go: 15%, Other: 31%</desc>
+  <title id="title">Callia's GitHub snapshot</title><desc id="desc">2 stars, 2 followers, 20 public repositories. Python: 29%, TypeScript: 21%, Go: 14%, Other: 36%</desc>
   <defs>
     <style>
       svg { --paper:#faf7e9; --ink:#514a3c; --muted:#6e6a57; --edge:#cac9ae; --rule:#aaa98b; --green:#a0b77e; --blue:#8ebdb8; --gold:#dfc17e; --lilac:#b5a6b5; }
@@ -18,12 +18,12 @@
     <text x="0" y="47" class="caption">Public GitHub activity</text>
     <text x="0" y="101" class="value">2</text><text x="0" y="127" class="label">Stars received</text>
     <text x="151" y="101" class="value">2</text><text x="151" y="127" class="label">Followers</text>
-    <text x="280" y="101" class="value">19</text><text x="280" y="127" class="label">Public repos</text>
+    <text x="280" y="101" class="value">20</text><text x="280" y="127" class="label">Public repos</text>
   </g>
   <g transform="translate(24 190)">
     <text x="0" y="21" class="heading">Primary languages</text><path d="M0 29 Q115 33 244 28" fill="none" stroke="var(--blue)" stroke-width="2.4"/>
     <text x="0" y="47" class="caption">Share of public repos with a detected language</text>
-    <g clip-path="url(#bar)"><rect x="0.0" y="64" width="117.8" height="12" fill="var(--green)"/><rect x="117.8" y="64" width="87.4" height="12" fill="var(--blue)"/><rect x="205.2" y="64" width="57.0" height="12" fill="var(--gold)"/><rect x="262.2" y="64" width="117.8" height="12" fill="var(--lilac)"/></g><rect x="0" y="64" width="380" height="12" rx="6" fill="none" stroke="var(--rule)" stroke-width="1"/>
-    <circle cx="4" cy="97" r="4" fill="var(--green)"/><text x="16" y="101" class="label">Python</text><text x="181" y="101" text-anchor="end" class="label">31%</text><circle cx="202" cy="97" r="4" fill="var(--blue)"/><text x="214" y="101" class="label">TypeScript</text><text x="379" y="101" text-anchor="end" class="label">23%</text><circle cx="4" cy="123" r="4" fill="var(--gold)"/><text x="16" y="127" class="label">Go</text><text x="181" y="127" text-anchor="end" class="label">15%</text><circle cx="202" cy="123" r="4" fill="var(--lilac)"/><text x="214" y="127" class="label">Other</text><text x="379" y="127" text-anchor="end" class="label">31%</text>
+    <g clip-path="url(#bar)"><rect x="0.0" y="64" width="110.2" height="12" fill="var(--green)"/><rect x="110.2" y="64" width="79.8" height="12" fill="var(--blue)"/><rect x="190.0" y="64" width="53.2" height="12" fill="var(--gold)"/><rect x="243.2" y="64" width="136.8" height="12" fill="var(--lilac)"/></g><rect x="0" y="64" width="380" height="12" rx="6" fill="none" stroke="var(--rule)" stroke-width="1"/>
+    <circle cx="4" cy="97" r="4" fill="var(--green)"/><text x="16" y="101" class="label">Python</text><text x="181" y="101" text-anchor="end" class="label">29%</text><circle cx="202" cy="97" r="4" fill="var(--blue)"/><text x="214" y="101" class="label">TypeScript</text><text x="379" y="101" text-anchor="end" class="label">21%</text><circle cx="4" cy="123" r="4" fill="var(--gold)"/><text x="16" y="127" class="label">Go</text><text x="181" y="127" text-anchor="end" class="label">14%</text><circle cx="202" cy="123" r="4" fill="var(--lilac)"/><text x="214" y="127" class="label">Other</text><text x="379" y="127" text-anchor="end" class="label">36%</text>
   </g>
 </svg>
